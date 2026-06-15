@@ -103,7 +103,7 @@ Os dados são sintéticos, mas modelados com fundamento técnico:
 - Os **modelos de tarifação** usam valores de referência compatíveis com tarifas reais de recarga comercial no Brasil (R$/kWh, R$/min, assinatura mensal, tarifa dinâmica por horário de ponta).
 - O **modelo preditivo** é um `RandomForestRegressor` (scikit-learn) treinado com features cíclicas de hora do dia e dia da semana, avaliado por erro médio absoluto (MAE) sobre o próprio histórico.
 
-## 6. Equipe — EVORTEX
+## 6. Equipe — 
 
 | Nome | RM |
 |---|---|
